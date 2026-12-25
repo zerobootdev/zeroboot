@@ -4,7 +4,8 @@
   "description": "<p>zeroboot creates isolated sandboxes for AI agents by booting a Firecracker microVM once, snapshotting its memory and CPU state, and then forking new KVM virtual machines from that snapshot with copy-on-write memory mappings. Each fork is a separate KVM virtual machine with hardware-enforced memory isolation. The project reports sub-millisecond fork latency and a few hundred kilobytes of memory per sandbox on its published benchmark; see the repository README for the measurement and its limitations.</p><p>Written in Rust. Includes an HTTP API and Python and TypeScript SDKs.</p>",
   "creators": [
     {
-      "name": "Miribyan, Adam"
+      "name": "Miribyan, Adam",
+      "orcid": "0009-0009-3786-3399"
     }
   ],
   "license": "Apache-2.0",

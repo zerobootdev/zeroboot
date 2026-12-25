@@ -6,6 +6,7 @@ abstract: "Sub-millisecond KVM virtual-machine sandboxes for AI agents, created 
 authors:
   - family-names: "Miribyan"
     given-names: "Adam"
+    orcid: "https://orcid.org/0009-0009-3786-3399"
 repository-code: "https://github.com/zerobootdev/zeroboot"
 url: "https://zeroboot.dev"
 license: Apache-2.0
